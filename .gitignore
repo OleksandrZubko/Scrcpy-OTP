@@ -1,0 +1,8 @@
+# Compiled native binary (rebuilt by install.sh)
+otp_hud
+
+# Local secrets / macOS junk
+*.json
+.DS_Store
+__pycache__/
+*.pyc
